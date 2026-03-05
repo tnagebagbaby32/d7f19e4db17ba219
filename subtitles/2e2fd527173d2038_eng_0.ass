@@ -1,0 +1,360 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:14.16,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.24,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:20.20,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.64,0:00:25.28,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.88,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:31.32,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.40,0:00:34.36,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.44,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.00,0:01:31.88,Default,,0,0,0,,SPECIAL EPISODE:\NSAVING PLANET EARTH - PART 3
+Dialogue: 0,0:01:37.84,0:01:39.00,Default,,0,0,0,,EARTH DAY CARNIVAL
+Dialogue: 0,0:01:40.24,0:01:42.16,Default,,0,0,0,,Why are you pacing, Mr. Boss?
+Dialogue: 0,0:01:42.24,0:01:46.08,Default,,0,0,0,,Why? Why, you say?
+Dialogue: 0,0:01:46.16,0:01:48.20,Default,,0,0,0,,This! Take a look at this!
+Dialogue: 0,0:01:50.64,0:01:53.56,Default,,0,0,0,,{\an8}"An invitation to the Earth Day Carnival."
+Dialogue: 0,0:01:54.72,0:01:58.56,Default,,0,0,0,,{\an8}"A special appearance by\Nthe Armored Monster?"
+Dialogue: 0,0:01:58.64,0:02:01.64,Default,,0,0,0,,And, "giant 3R replica of Earth"?
+Dialogue: 0,0:02:01.72,0:02:03.12,Default,,0,0,0,,Yes, Probe!
+Dialogue: 0,0:02:03.20,0:02:07.48,Default,,0,0,0,,BoBoiBoy has been busy\Npromoting peace and protecting Earth!
+Dialogue: 0,0:02:07.56,0:02:11.92,Default,,0,0,0,,They're going to screen\Nhow they defeated the Armored Monster!
+Dialogue: 0,0:02:12.00,0:02:15.96,Default,,0,0,0,,Isn't that good, Mr. Boss?\NWe won't be exposed.
+Dialogue: 0,0:02:16.04,0:02:19.00,Default,,0,0,0,,You have yet to embrace
+Dialogue: 0,0:02:19.08,0:02:23.40,Default,,0,0,0,,the true purpose and responsibility\Nof Jero-Jero Supervillains!
+Dialogue: 0,0:02:23.48,0:02:28.44,Default,,0,0,0,,Any failure in the name of evil\Nis our failure!
+Dialogue: 0,0:02:28.52,0:02:33.92,Default,,0,0,0,,Any insult to the name of evil\Nis also an insult to us!
+Dialogue: 0,0:02:37.36,0:02:39.68,Default,,0,0,0,,Such a moving display of emotion!
+Dialogue: 0,0:02:40.48,0:02:44.24,Default,,0,0,0,,We have to disrupt the Earth Day Carnival
+Dialogue: 0,0:02:44.32,0:02:49.28,Default,,0,0,0,,and save our evil accomplice,\Nthe Armored Monster.
+Dialogue: 0,0:02:51.24,0:02:55.00,Default,,0,0,0,,WELCOME TO THE EARTH DAY CARNIVAL
+Dialogue: 0,0:02:57.84,0:03:03.44,Default,,0,0,0,,Welcome to the Earth Day Carnival,\Nheld by Rintis Island Primary School!
+Dialogue: 0,0:03:03.52,0:03:07.24,Default,,0,0,0,,Come on in, everyone!\NFeel free to visit all the booths!
+Dialogue: 0,0:03:09.12,0:03:11.96,Default,,0,0,0,,Besides info on how to protect Earth,
+Dialogue: 0,0:03:12.04,0:03:15.44,Default,,0,0,0,,there are lots of free goodies\Nfrom the booths here!
+Dialogue: 0,0:03:15.52,0:03:17.40,Default,,0,0,0,,That's right!
+Dialogue: 0,0:03:17.48,0:03:19.52,Default,,0,0,0,,There are recycled paper notebooks,
+Dialogue: 0,0:03:19.60,0:03:20.64,Default,,0,0,0,,paper cups,
+Dialogue: 0,0:03:20.72,0:03:23.72,Default,,0,0,0,,tire vases,\Nand even a special Earth Day bag!
+Dialogue: 0,0:03:23.80,0:03:26.40,Default,,0,0,0,,Everything is made\Nfrom recycled materials!
+Dialogue: 0,0:03:26.48,0:03:29.80,Default,,0,0,0,,Wow, these recycled products are awesome!
+Dialogue: 0,0:03:31.16,0:03:33.12,Default,,0,0,0,,Recycling has a lot of benefits!
+Dialogue: 0,0:03:33.20,0:03:37.28,Default,,0,0,0,,And don't forget to gather\Nat the main stage at 10:00 a.m.
+Dialogue: 0,0:03:37.36,0:03:40.52,Default,,0,0,0,,to witness the launch\Nof the Earth Day celebration.
+Dialogue: 0,0:03:40.60,0:03:47.00,Default,,0,0,0,,See the giant 3R replica of Earth\Nmade out of recycled materials!
+Dialogue: 0,0:03:48.20,0:03:52.52,Default,,0,0,0,,There'll also be a special appearance\Nby the Armored Monster.
+Dialogue: 0,0:03:52.60,0:03:55.28,Default,,0,0,0,,Goodness me! The Armored Monster is here?
+Dialogue: 0,0:03:55.36,0:03:57.32,Default,,0,0,0,,What if he throws a fit again?
+Dialogue: 0,0:03:57.40,0:03:58.60,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:03:58.68,0:04:01.16,Default,,0,0,0,,The Armored Monster\Nis no longer dangerous!
+Dialogue: 0,0:04:01.24,0:04:03.64,Default,,0,0,0,,Oh no. Where is BoBoiBoy?
+Dialogue: 0,0:04:03.72,0:04:06.44,Default,,0,0,0,,I don't feel safe without BoBoiBoy around.
+Dialogue: 0,0:04:07.44,0:04:09.60,Default,,0,0,0,,He's around.
+Dialogue: 0,0:04:09.68,0:04:12.00,Default,,0,0,0,,Don't worry. We have Gopal!
+Dialogue: 0,0:04:12.84,0:04:14.08,Default,,0,0,0,,What can that kid do?
+Dialogue: 0,0:04:14.16,0:04:17.44,Default,,0,0,0,,I want BoBoiBoy! Then we'll be safe!
+Dialogue: 0,0:04:18.16,0:04:19.12,Default,,0,0,0,,Give it a rest.
+Dialogue: 0,0:04:19.20,0:04:21.56,Default,,0,0,0,,If they say it's safe, I'm sure it's safe!
+Dialogue: 0,0:04:21.64,0:04:22.60,Default,,0,0,0,,Hey! Look at that!
+Dialogue: 0,0:04:22.68,0:04:26.60,Default,,0,0,0,,Come! Lots of mystery prizes to be won!
+Dialogue: 0,0:04:26.68,0:04:31.52,Default,,0,0,0,,Wow! Mystery prizes?\NWhat are you waiting for? Let's go!
+Dialogue: 0,0:04:31.60,0:04:35.24,Default,,0,0,0,,Have fun! See you at ten o'clock!
+Dialogue: 0,0:04:37.80,0:04:39.80,Default,,0,0,0,,Fang! Have you seen BoBoiBoy or Gopal?
+Dialogue: 0,0:04:39.88,0:04:43.28,Default,,0,0,0,,{\an8}Gopal? I told him\Nto get some more pamphlets.
+Dialogue: 0,0:04:43.36,0:04:45.00,Default,,0,0,0,,{\an8}He's been gone ever since!
+Dialogue: 0,0:04:45.08,0:04:46.64,Default,,0,0,0,,{\an8}I'm running out of pamphlets!
+Dialogue: 0,0:04:47.76,0:04:50.32,Default,,0,0,0,,Oh, that Gopal. Which way did he go?
+Dialogue: 0,0:04:50.40,0:04:51.88,Default,,0,0,0,,{\an8}In that direction!
+Dialogue: 0,0:04:51.96,0:04:54.00,Default,,0,0,0,,Let's go look for him!
+Dialogue: 0,0:04:55.60,0:04:56.60,Default,,0,0,0,,Thanks, ma'am!
+Dialogue: 0,0:04:58.12,0:05:00.36,Default,,0,0,0,,This ice cream is yummy! Two more, please!
+Dialogue: 0,0:05:00.44,0:05:03.36,Default,,0,0,0,,You're supposed to be helping\Nat the carnival, right?
+Dialogue: 0,0:05:04.44,0:05:07.52,Default,,0,0,0,,I'm helping out by eating this ice cream\Nto reduce global warming.
+Dialogue: 0,0:05:10.32,0:05:12.24,Default,,0,0,0,,You were here all along?
+Dialogue: 0,0:05:13.40,0:05:16.60,Default,,0,0,0,,I told you to get pamphlets,\Nbut you got ice cream?
+Dialogue: 0,0:05:16.68,0:05:19.84,Default,,0,0,0,,That's not nice, Gopal.\NYou were supposed to help Fang!
+Dialogue: 0,0:05:20.72,0:05:23.16,Default,,0,0,0,,This ice cream is for you.
+Dialogue: 0,0:05:23.24,0:05:25.80,Default,,0,0,0,,-Here's your carrot ice cream.\N-What?
+Dialogue: 0,0:05:29.64,0:05:31.20,Default,,0,0,0,,Just as useless.
+Dialogue: 0,0:05:32.28,0:05:34.56,Default,,0,0,0,,Is it just you here? Where's BoBoiBoy?
+Dialogue: 0,0:05:35.92,0:05:37.28,Default,,0,0,0,,That's why I'm here.
+Dialogue: 0,0:05:37.36,0:05:39.88,Default,,0,0,0,,I wanted to cheer BoBoiBoy up\Nwith ice cream.
+Dialogue: 0,0:05:39.96,0:05:42.68,Default,,0,0,0,,What? Cheer him up? What's up with him?
+Dialogue: 0,0:05:47.40,0:05:49.52,Default,,0,0,0,,There he is.\NHe's been sulking all morning.
+Dialogue: 0,0:05:50.32,0:05:52.04,Default,,0,0,0,,What's wrong, BoBoiBoy?
+Dialogue: 0,0:05:52.12,0:05:54.60,Default,,0,0,0,,Here's an ice cream. Don't be glum.
+Dialogue: 0,0:05:56.88,0:05:59.88,Default,,0,0,0,,Tell us. We might be able to help.
+Dialogue: 0,0:05:59.96,0:06:01.48,Default,,0,0,0,,Actually--
+Dialogue: 0,0:06:01.56,0:06:04.00,Default,,0,0,0,,He's upset that all our parents came,
+Dialogue: 0,0:06:04.08,0:06:07.28,Default,,0,0,0,,but his parents couldn't\Neven though he asked them to.
+Dialogue: 0,0:06:07.36,0:06:08.56,Default,,0,0,0,,That's why he's sad.
+Dialogue: 0,0:06:08.64,0:06:10.24,Default,,0,0,0,,He's a daddy's boy.
+Dialogue: 0,0:06:11.32,0:06:13.12,Default,,0,0,0,,What? It's true, isn't it?
+Dialogue: 0,0:06:14.24,0:06:16.00,Default,,0,0,0,,My parents can't make it.
+Dialogue: 0,0:06:16.08,0:06:17.44,Default,,0,0,0,,They're busy.
+Dialogue: 0,0:06:17.52,0:06:21.20,Default,,0,0,0,,My parents are busy too.\NThey can't make it either.
+Dialogue: 0,0:06:21.28,0:06:24.96,Default,,0,0,0,,Can't you guys show some empathy?
+Dialogue: 0,0:06:26.20,0:06:28.60,Default,,0,0,0,,What do they do for a living?
+Dialogue: 0,0:06:28.68,0:06:30.80,Default,,0,0,0,,Can't they come on a weekend?
+Dialogue: 0,0:06:30.88,0:06:34.24,Default,,0,0,0,,My dad's a diplomat.\NMy mom has to follow him around.
+Dialogue: 0,0:06:34.32,0:06:37.00,Default,,0,0,0,,A diplomat? They must be far away.
+Dialogue: 0,0:06:37.08,0:06:38.96,Default,,0,0,0,,That's why they can't make it.
+Dialogue: 0,0:06:39.04,0:06:41.68,Default,,0,0,0,,It's all right.\NTok Aba and Ochobot are around!
+Dialogue: 0,0:06:42.84,0:06:47.32,Default,,0,0,0,,They have to run the store today.\NThey have lots of customers on weekends.
+Dialogue: 0,0:06:49.44,0:06:53.88,Default,,0,0,0,,That's enough, BoBoiBoy.\NLet's go around and check out the stalls.
+Dialogue: 0,0:06:53.96,0:06:56.08,Default,,0,0,0,,It's awesome! Lots to explore!
+Dialogue: 0,0:06:56.16,0:06:59.44,Default,,0,0,0,,Yeah! Just tell me what you want!\NIt's my treat!
+Dialogue: 0,0:06:59.52,0:07:00.48,Default,,0,0,0,,Treat?
+Dialogue: 0,0:07:02.12,0:07:06.64,Default,,0,0,0,,My dad couldn't make it today. Woe is me.
+Dialogue: 0,0:07:07.72,0:07:10.48,Default,,0,0,0,,Hey! We just saw your dad.
+Dialogue: 0,0:07:10.56,0:07:13.00,Default,,0,0,0,,Oh man, why did he show up?
+Dialogue: 0,0:07:14.00,0:07:15.72,Default,,0,0,0,,You're so ungrateful.
+Dialogue: 0,0:07:15.80,0:07:17.16,Default,,0,0,0,,What? A message?
+Dialogue: 0,0:07:17.24,0:07:21.44,Default,,0,0,0,,Oh no! I've got to go.\NSee you guys in a bit.
+Dialogue: 0,0:07:21.96,0:07:24.92,Default,,0,0,0,,Hey, don't run off!\NWho's going to distribute these?
+Dialogue: 0,0:07:25.52,0:07:28.00,Default,,0,0,0,,You do it! I've got an emergency!
+Dialogue: 0,0:07:28.08,0:07:30.20,Default,,0,0,0,,That brat! So lazy!
+Dialogue: 0,0:07:30.28,0:07:31.68,Default,,0,0,0,,I have to do all the work.
+Dialogue: 0,0:07:33.56,0:07:35.00,Default,,0,0,0,,OK, let's go.
+Dialogue: 0,0:07:35.92,0:07:37.96,Default,,0,0,0,,But if you guys come with me,
+Dialogue: 0,0:07:38.04,0:07:40.20,Default,,0,0,0,,who's going to welcome the visitors?
+Dialogue: 0,0:07:41.00,0:07:42.24,Default,,0,0,0,,No problem.
+Dialogue: 0,0:07:42.32,0:07:44.64,Default,,0,0,0,,-I've handed over the job to Iwan.\N-Iwan?
+Dialogue: 0,0:07:55.64,0:07:59.84,Default,,0,0,0,,It's the Earth Mascot!\NCan we take a selfie?
+Dialogue: 0,0:07:59.92,0:08:01.08,Default,,0,0,0,,No!
+Dialogue: 0,0:08:01.16,0:08:04.00,Default,,0,0,0,,How dare you shove Justice away!
+Dialogue: 0,0:08:04.08,0:08:07.36,Default,,0,0,0,,Boss, We're dressed as Earth Mascot.
+Dialogue: 0,0:08:07.44,0:08:12.32,Default,,0,0,0,,We have to pretend to be friendly.\NIf not, our cover will be blown!
+Dialogue: 0,0:08:12.40,0:08:13.84,Default,,0,0,0,,Fine!
+Dialogue: 0,0:08:14.80,0:08:16.48,Default,,0,0,0,,Happy Earth Day!
+Dialogue: 0,0:08:16.56,0:08:20.36,Default,,0,0,0,,Let's take a selfie with me!
+Dialogue: 0,0:08:20.44,0:08:23.72,Default,,0,0,0,,That's the right attitude.
+Dialogue: 0,0:08:25.76,0:08:30.72,Default,,0,0,0,,Thank you for taking a selfie\Nwith me. Goodbye!
+Dialogue: 0,0:08:55.92,0:08:57.80,Default,,0,0,0,,PAINTING EXHIBITION
+Dialogue: 0,0:08:59.92,0:09:01.88,Default,,0,0,0,,MINISTRY OF HOUSING AND LOCAL GOVERNMENT
+Dialogue: 0,0:09:01.96,0:09:05.04,Default,,0,0,0,,-Hi, kids!\N-Wow! What is this thing?
+Dialogue: 0,0:09:06.56,0:09:09.12,Default,,0,0,0,,It's a model\Nof a rubbish dump site and an incinerator!
+Dialogue: 0,0:09:15.28,0:09:17.12,Default,,0,0,0,,Wow! This looks realistic.
+Dialogue: 0,0:09:19.24,0:09:21.20,Default,,0,0,0,,It stinks!
+Dialogue: 0,0:09:21.28,0:09:23.72,Default,,0,0,0,,This is air pollution!
+Dialogue: 0,0:09:23.80,0:09:29.00,Default,,0,0,0,,Yes, it's not only air pollution,\Nit's water pollution as well.
+Dialogue: 0,0:09:29.08,0:09:31.52,Default,,0,0,0,,Oh no! There go all the fish.
+Dialogue: 0,0:09:32.44,0:09:35.04,Default,,0,0,0,,The water from the river\Nisn't safe to drink!
+Dialogue: 0,0:09:35.12,0:09:38.12,Default,,0,0,0,,That is why we need to cut down\Nour waste disposal!
+Dialogue: 0,0:09:38.20,0:09:43.04,Default,,0,0,0,,The more rubbish we produce, the bigger\Nthe area needed to dispose of it.
+Dialogue: 0,0:09:43.12,0:09:45.72,Default,,0,0,0,,What? So, there'll be more\Npollution problems?
+Dialogue: 0,0:09:45.80,0:09:48.56,Default,,0,0,0,,But how can we reduce waste?
+Dialogue: 0,0:09:48.64,0:09:50.40,Default,,0,0,0,,People throw away rubbish daily!
+Dialogue: 0,0:09:50.48,0:09:52.76,Default,,0,0,0,,Oh, that's easy!
+Dialogue: 0,0:09:52.84,0:09:53.92,Default,,0,0,0,,Just separate it!
+Dialogue: 0,0:09:54.00,0:09:57.52,Default,,0,0,0,,{\i1}Put all your disposable waste{\i0}\N{\i1}inside the bin,{\i0}
+Dialogue: 0,0:09:57.60,0:10:02.48,Default,,0,0,0,,{\i1}and your recyclables next to it.{\i0}\N{\i1}Easy, isn't it?{\i0}
+Dialogue: 0,0:10:02.56,0:10:05.60,Default,,0,0,0,,{\i1}So, the garbage trucks{\i0}
+Dialogue: 0,0:10:05.68,0:10:08.96,Default,,0,0,0,,{\i1}will only take non-recyclable waste{\i0}\N{\i1}to the disposal center.{\i0}
+Dialogue: 0,0:10:09.04,0:10:12.92,Default,,0,0,0,,{\an8}{\i1}And recyclable materials{\i0}\N{\i1}will be sent to a recycling center?{\i0}
+Dialogue: 0,0:10:13.00,0:10:13.88,Default,,0,0,0,,That's right!
+Dialogue: 0,0:10:13.96,0:10:16.12,Default,,0,0,0,,{\i1}So, a lot of waste can be reduced{\i0}
+Dialogue: 0,0:10:16.20,0:10:19.08,Default,,0,0,0,,{\i1}and more new things can be produced!{\i0}
+Dialogue: 0,0:10:20.36,0:10:22.44,Default,,0,0,0,,That is how we can save the Earth
+Dialogue: 0,0:10:22.52,0:10:24.52,Default,,0,0,0,,besides defeating aliens.
+Dialogue: 0,0:10:24.60,0:10:26.08,Default,,0,0,0,,Did you hear that, BoBoiBoy?
+Dialogue: 0,0:10:27.40,0:10:28.48,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:10:29.08,0:10:32.16,Default,,0,0,0,,Happy Earth Day! Bye! Thank You!
+Dialogue: 0,0:10:32.24,0:10:36.20,Default,,0,0,0,,Enough. The photo session is over!
+Dialogue: 0,0:10:36.80,0:10:38.48,Default,,0,0,0,,We're here, Mr. Boss!
+Dialogue: 0,0:10:43.84,0:10:46.60,Default,,0,0,0,,What are you two doing here?
+Dialogue: 0,0:10:46.68,0:10:49.60,Default,,0,0,0,,Don't worry. We're here to rescue you.
+Dialogue: 0,0:10:49.68,0:10:52.24,Default,,0,0,0,,Probe! Prepare the distraction!
+Dialogue: 0,0:10:52.32,0:10:53.68,Default,,0,0,0,,Yes, Mr. Boss!
+Dialogue: 0,0:10:55.20,0:10:58.60,Default,,0,0,0,,There a lot of ways to save Earth.
+Dialogue: 0,0:10:58.68,0:11:02.16,Default,,0,0,0,,{\i1}Right! All this while,{\i0}\N{\i1}we've been mixing up the trash.{\i0}
+Dialogue: 0,0:11:02.24,0:11:06.92,Default,,0,0,0,,{\i1}It's hard to recycle when food waste{\i0}\N{\i1}is thrown out with recyclables.{\i0}
+Dialogue: 0,0:11:07.00,0:11:09.08,Default,,0,0,0,,It's dirty and troublesome!
+Dialogue: 0,0:11:09.16,0:11:11.36,Default,,0,0,0,,Do you know that by recycling,
+Dialogue: 0,0:11:11.44,0:11:14.36,Default,,0,0,0,,we reduce the use of natural resources?
+Dialogue: 0,0:11:14.44,0:11:16.00,Default,,0,0,0,,Yes, for example,
+Dialogue: 0,0:11:16.08,0:11:20.40,Default,,0,0,0,,when we recycle newspapers and magazines,\Nwe get to reduce deforestation!
+Dialogue: 0,0:11:20.48,0:11:24.24,Default,,0,0,0,,Recycling plastics and rubber\Ncan reduce open burning,
+Dialogue: 0,0:11:24.32,0:11:28.36,Default,,0,0,0,,which releases harmful gases\Nthat affect our health and environment!
+Dialogue: 0,0:11:28.44,0:11:30.92,Default,,0,0,0,,We can reduce the greenhouse effect!
+Dialogue: 0,0:11:31.00,0:11:33.68,Default,,0,0,0,,"Green house" effect?\NA school sports house?
+Dialogue: 0,0:11:33.76,0:11:36.00,Default,,0,0,0,,No, it's not!
+Dialogue: 0,0:11:36.08,0:11:37.64,Default,,0,0,0,,The greenhouse effect happens
+Dialogue: 0,0:11:37.72,0:11:40.04,Default,,0,0,0,,{\an8}{\i1}when gases such as carbon dioxide,{\i0}
+Dialogue: 0,0:11:40.12,0:11:43.96,Default,,0,0,0,,{\an8}{\i1}carbon monoxide, and nitrogen dioxide{\i0}\N{\i1}rise to abnormal levels!{\i0}
+Dialogue: 0,0:11:44.04,0:11:46.64,Default,,0,0,0,,Oh! Are those gases dangerous?
+Dialogue: 0,0:11:46.72,0:11:48.64,Default,,0,0,0,,Of course they're dangerous.
+Dialogue: 0,0:11:48.72,0:11:52.68,Default,,0,0,0,,Those gases contain molecules\Nthat retain heat.
+Dialogue: 0,0:11:52.76,0:11:56.04,Default,,0,0,0,,They trap the heat, slowing the processes\Nthat release the heat.
+Dialogue: 0,0:11:56.12,0:11:57.64,Default,,0,0,0,,That's right!
+Dialogue: 0,0:11:57.72,0:12:02.12,Default,,0,0,0,,So, infrared rays from the sun\Nwon't fully reflect
+Dialogue: 0,0:12:02.20,0:12:07.92,Default,,0,0,0,,due to too much gas in the atmosphere,\Nwhich causes global warming!
+Dialogue: 0,0:12:08.00,0:12:10.64,Default,,0,0,0,,Yes! When global warming happens,
+Dialogue: 0,0:12:10.72,0:12:13.04,Default,,0,0,0,,the ice in the Arctic melts,
+Dialogue: 0,0:12:13.12,0:12:15.08,Default,,0,0,0,,causing the sea level to rise.
+Dialogue: 0,0:12:15.16,0:12:17.04,Default,,0,0,0,,Eventually, we'll be underwater.
+Dialogue: 0,0:12:17.12,0:12:18.36,Default,,0,0,0,,Got it?
+Dialogue: 0,0:12:23.24,0:12:24.40,Default,,0,0,0,,This is delicious!
+Dialogue: 0,0:12:25.20,0:12:28.00,Default,,0,0,0,,Those rascals!\NTeaching them is a waste of time!
+Dialogue: 0,0:12:30.72,0:12:34.64,Default,,0,0,0,,{\i1}Attention! BoBoiBoy and friends,{\i0}\N{\i1}please report to the main stage!{\i0}
+Dialogue: 0,0:12:34.72,0:12:37.16,Default,,0,0,0,,It's already ten o'clock! Let's go!
+Dialogue: 0,0:12:39.44,0:12:40.48,Default,,0,0,0,,Hurry!
+Dialogue: 0,0:12:40.56,0:12:45.40,Default,,0,0,0,,Yes! We will launch the Earth Day Carnival
+Dialogue: 0,0:12:45.48,0:12:47.48,Default,,0,0,0,,by presenting…
+Dialogue: 0,0:12:49.48,0:12:54.04,Default,,0,0,0,,this giant replica of Earth,\Nmade out of recycled materials!
+Dialogue: 0,0:12:55.88,0:13:00.72,Default,,0,0,0,,This was made thanks to the hard work\Nand efforts of my students!
+Dialogue: 0,0:13:00.80,0:13:05.32,Default,,0,0,0,,It is 100 percent\Nmade out of recycled materials!
+Dialogue: 0,0:13:05.40,0:13:07.08,Default,,0,0,0,,Give them a round of applause!
+Dialogue: 0,0:13:07.88,0:13:09.36,Default,,0,0,0,,It must be heavy.
+Dialogue: 0,0:13:09.44,0:13:12.32,Default,,0,0,0,,Don't worry. The replica isn't heavy.
+Dialogue: 0,0:13:12.40,0:13:16.32,Default,,0,0,0,,We used paper, plastic, and aluminum tins!
+Dialogue: 0,0:13:17.00,0:13:20.12,Default,,0,0,0,,And for the next bit, allow us to present
+Dialogue: 0,0:13:20.20,0:13:22.76,Default,,0,0,0,,the Armored Monster!
+Dialogue: 0,0:13:24.56,0:13:26.52,Default,,0,0,0,,Go home!
+Dialogue: 0,0:13:26.60,0:13:29.64,Default,,0,0,0,,One, two, three, pull!
+Dialogue: 0,0:13:32.36,0:13:34.20,Default,,0,0,0,,Where did he go?
+Dialogue: 0,0:13:34.28,0:13:36.40,Default,,0,0,0,,He escaped!
+Dialogue: 0,0:13:36.48,0:13:38.84,Default,,0,0,0,,Oh no! This is dangerous!
+Dialogue: 0,0:13:38.92,0:13:40.36,Default,,0,0,0,,What if he attacks us again?
+Dialogue: 0,0:13:42.24,0:13:43.32,Default,,0,0,0,,Now, Probe!
+Dialogue: 0,0:13:58.36,0:14:02.52,Default,,0,0,0,,It's ready, Mr. Boss!\NIt's filled with metal and cement!
+Dialogue: 0,0:14:21.40,0:14:22.96,Default,,0,0,0,,That's Adu Du and Probe!
+Dialogue: 0,0:14:26.20,0:14:28.60,Default,,0,0,0,,This mascot costume was getting hot.
+Dialogue: 0,0:14:28.68,0:14:32.52,Default,,0,0,0,,Oh no, bro! What happened?
+Dialogue: 0,0:14:34.80,0:14:38.24,Default,,0,0,0,,You dare try to smuggle out\Nthis Armored Monster?
+Dialogue: 0,0:14:38.32,0:14:40.44,Default,,0,0,0,,What are we going to do, Mr. Boss?
+Dialogue: 0,0:14:41.64,0:14:44.28,Default,,0,0,0,,Don't worry. There is always Plan B!
+Dialogue: 0,0:14:44.36,0:14:46.88,Default,,0,0,0,,Armored Monster! Prepare to attack!
+Dialogue: 0,0:14:46.96,0:14:49.08,Default,,0,0,0,,Let's beat up BoBoiBoy!
+Dialogue: 0,0:14:49.16,0:14:51.44,Default,,0,0,0,,What? Beat up BoBoiBoy?
+Dialogue: 0,0:14:51.52,0:14:54.52,Default,,0,0,0,,Sorry, no can do, bro.
+Dialogue: 0,0:14:54.60,0:14:57.44,Default,,0,0,0,,-What?\N-How come?
+Dialogue: 0,0:14:58.36,0:15:01.28,Default,,0,0,0,,My contract to fight with BoBoiBoy\Nended yesterday, bro.
+Dialogue: 0,0:15:02.84,0:15:05.16,Default,,0,0,0,,What kind of a monster are you?
+Dialogue: 0,0:15:05.24,0:15:07.36,Default,,0,0,0,,It was all about the money, bro.
+Dialogue: 0,0:15:07.44,0:15:10.28,Default,,0,0,0,,That's why I took this job\Nto cause a ruckus.
+Dialogue: 0,0:15:10.36,0:15:13.64,Default,,0,0,0,,The contract is up. My job is done.
+Dialogue: 0,0:15:13.72,0:15:16.24,Default,,0,0,0,,Looks like we have no other option.
+Dialogue: 0,0:15:16.32,0:15:18.04,Default,,0,0,0,,Let's go back to Plan A!
+Dialogue: 0,0:15:18.12,0:15:19.20,Default,,0,0,0,,Shoot, Probe!
+Dialogue: 0,0:15:19.28,0:15:20.92,Default,,0,0,0,,All right!
+Dialogue: 0,0:15:27.48,0:15:28.72,Default,,0,0,0,,Run!
+Dialogue: 0,0:15:29.60,0:15:33.00,Default,,0,0,0,,-Ying, Yaya! Rescue everyone!\N-Got it!
+Dialogue: 0,0:15:37.76,0:15:40.24,Default,,0,0,0,,Hurry, Mr. Boss. We have to escape!
+Dialogue: 0,0:15:41.92,0:15:44.36,Default,,0,0,0,,Happy Earth Day! See you next time.
+Dialogue: 0,0:15:45.48,0:15:47.20,Default,,0,0,0,,Insolent beasts!
+Dialogue: 0,0:15:47.28,0:15:48.92,Default,,0,0,0,,-Fire!\N-Gopal!
+Dialogue: 0,0:15:51.64,0:15:53.28,Default,,0,0,0,,Transform it into something soft!
+Dialogue: 0,0:15:54.32,0:15:56.40,Default,,0,0,0,,Yaya's Cookies Transformation!
+Dialogue: 0,0:16:01.32,0:16:04.08,Default,,0,0,0,,Ouch. It's harder now.
+Dialogue: 0,0:16:05.84,0:16:08.20,Default,,0,0,0,,BoBoiBoy Thunderstorm!
+Dialogue: 0,0:16:13.48,0:16:15.68,Default,,0,0,0,,Thunderstorm Slash!
+Dialogue: 0,0:16:17.56,0:16:18.80,Default,,0,0,0,,This thing is really hard!
+Dialogue: 0,0:16:20.00,0:16:22.64,Default,,0,0,0,,Is it true that sorting waste\Ncan save Earth?
+Dialogue: 0,0:16:22.72,0:16:26.64,Default,,0,0,0,,Yes! If not, over time,\NEarth will be a dangerous place.
+Dialogue: 0,0:16:26.72,0:16:29.56,Default,,0,0,0,,How can Earth be dangerous--
+Dialogue: 0,0:16:30.76,0:16:33.16,Default,,0,0,0,,Ouch, that hurts.
+Dialogue: 0,0:16:33.84,0:16:35.60,Default,,0,0,0,,Giant Yaya cookies!
+Dialogue: 0,0:16:36.56,0:16:39.76,Default,,0,0,0,,-Save the teacher of justice, BoBoiBoy!\N-Lightning Speed.
+Dialogue: 0,0:16:40.40,0:16:41.68,Default,,0,0,0,,BoBoiBoy Quake!
+Dialogue: 0,0:16:41.76,0:16:43.36,Default,,0,0,0,,Earth Barrier!
+Dialogue: 0,0:16:48.60,0:16:51.80,Default,,0,0,0,,I can't stop this ball.
+Dialogue: 0,0:16:51.88,0:16:52.72,Default,,0,0,0,,Move aside!
+Dialogue: 0,0:16:54.16,0:16:56.68,Default,,0,0,0,,Gravitational Power Lift!
+Dialogue: 0,0:17:01.48,0:17:03.16,Default,,0,0,0,,Powerful Punch!
+Dialogue: 0,0:17:06.56,0:17:08.20,Default,,0,0,0,,Hooray! Well done, Yaya!
+Dialogue: 0,0:17:10.00,0:17:15.00,Default,,0,0,0,,What? These are Yaya's cookies!\NRun for your lives, everyone!
+Dialogue: 0,0:17:15.08,0:17:16.40,Default,,0,0,0,,Save yourselves!
+Dialogue: 0,0:17:19.84,0:17:21.12,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:17:27.52,0:17:31.28,Default,,0,0,0,,Thank goodness you managed to stop\Nthat rolling ball of Earth.
+Dialogue: 0,0:17:31.36,0:17:34.32,Default,,0,0,0,,If not, we'd all have become pancakes.
+Dialogue: 0,0:17:34.40,0:17:37.80,Default,,0,0,0,,But the Armored Monster\Nmanaged to get away.
+Dialogue: 0,0:17:37.88,0:17:41.68,Default,,0,0,0,,It's all right, BoBoiBoy.\NAs long as we're safe.
+Dialogue: 0,0:17:41.76,0:17:44.32,Default,,0,0,0,,Hey, what do you mean "safe"? Look at us!
+Dialogue: 0,0:17:45.20,0:17:46.04,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:17:47.56,0:17:49.00,Default,,0,0,0,,You made it, Tok Aba?
+Dialogue: 0,0:17:49.08,0:17:53.60,Default,,0,0,0,,Of course. I came to have a look\Nat what you all did.
+Dialogue: 0,0:17:54.24,0:17:57.00,Default,,0,0,0,,But what happened here?
+Dialogue: 0,0:17:57.08,0:17:58.52,Default,,0,0,0,,Thanks for coming, Tok.
+Dialogue: 0,0:17:58.60,0:18:00.16,Default,,0,0,0,,I know you're busy.
+Dialogue: 0,0:18:01.88,0:18:03.16,Default,,0,0,0,,You're welcome.
+Dialogue: 0,0:18:03.24,0:18:06.56,Default,,0,0,0,,Here. I was a little late\Nbecause I was waiting for this.
+Dialogue: 0,0:18:06.64,0:18:07.88,Default,,0,0,0,,What's that?
+Dialogue: 0,0:18:07.96,0:18:10.24,Default,,0,0,0,,It's a postcard\Nfrom BoBoiBoy's mom and dad.
+Dialogue: 0,0:18:10.32,0:18:12.08,Default,,0,0,0,,{\an8}Wow! Where is this from?
+Dialogue: 0,0:18:12.16,0:18:16.00,Default,,0,0,0,,No idea. How am I supposed to know?
+Dialogue: 0,0:18:16.08,0:18:18.72,Default,,0,0,0,,Come, let's all help clean up this place!
+Dialogue: 0,0:18:18.80,0:18:19.68,Default,,0,0,0,,Let's do it!
+Dialogue: 0,0:18:19.76,0:18:22.36,Default,,0,0,0,,Where's Fang? Didn't he say he'd be back?
+Dialogue: 0,0:18:22.44,0:18:24.40,Default,,0,0,0,,{\an8}Yes, he's gone missing!
+Dialogue: 0,0:18:24.48,0:18:26.08,Default,,0,0,0,,{\an8}Watch out, Fang!
+Dialogue: 0,0:18:26.80,0:18:28.88,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:18:28.96,0:18:31.64,Default,,0,0,0,,Bro, you even got me a space pod!
+Dialogue: 0,0:18:31.72,0:18:33.28,Default,,0,0,0,,You're welcome.
+Dialogue: 0,0:18:33.36,0:18:36.64,Default,,0,0,0,,What are evil friends for,\Nif we don't help each other out?
+Dialogue: 0,0:18:36.72,0:18:39.64,Default,,0,0,0,,But he didn't help us, Mr. Boss!
+Dialogue: 0,0:18:39.72,0:18:43.48,Default,,0,0,0,,Probe, as Jero-Jero Supervillains,
+Dialogue: 0,0:18:43.56,0:18:46.40,Default,,0,0,0,,we can't be calculative\Nwith other villains!
+Dialogue: 0,0:18:46.48,0:18:49.08,Default,,0,0,0,,It is our responsibility, you know!
+Dialogue: 0,0:18:49.16,0:18:53.60,Default,,0,0,0,,Wow, villains on Earth are nice!\NI need to put this in the report.
+Dialogue: 0,0:18:54.84,0:18:56.76,Default,,0,0,0,,Yes.
+Dialogue: 0,0:18:56.84,0:19:03.36,Default,,0,0,0,,I'm actually here to get data and observe\NBoBoiBoy's strength and progress.
+Dialogue: 0,0:19:03.44,0:19:06.80,Default,,0,0,0,,-What?\N-And my mission's a success, bro!
+Dialogue: 0,0:19:06.88,0:19:09.88,Default,,0,0,0,,My boss will surely give me a bonus!
+Dialogue: 0,0:19:09.96,0:19:12.12,Default,,0,0,0,,Hey! Who is your boss?
+Dialogue: 0,0:19:13.12,0:19:15.16,Default,,0,0,0,,It's a secret, bro!
+Dialogue: 0,0:19:15.24,0:19:17.44,Default,,0,0,0,,Come on, tell us.
+Dialogue: 0,0:19:17.52,0:19:19.20,Default,,0,0,0,,We helped you, didn't we?
+Dialogue: 0,0:19:20.04,0:19:21.32,Default,,0,0,0,,That's right.
+Dialogue: 0,0:19:21.92,0:19:24.80,Default,,0,0,0,,I'm pretty sure you know him.
+Dialogue: 0,0:19:24.88,0:19:27.96,Default,,0,0,0,,It's your old friend, bro. Ejo Jo!
+Dialogue: 0,0:19:28.04,0:19:29.16,Default,,0,0,0,,-What?\N-What?
+Dialogue: 0,0:19:30.76,0:19:34.80,Default,,0,0,0,,Okay, got to go, bro!\NOr else I'll be late!
+Dialogue: 0,0:19:34.88,0:19:38.24,Default,,0,0,0,,Thanks a lot! Goodbye!
+Dialogue: 0,0:19:42.52,0:19:46.16,Default,,0,0,0,,-Ejo Jo is coming?\N-Ejo Jo is coming?
+Dialogue: 0,0:19:58.20,0:20:01.88,Default,,0,0,0,,Message received. I will be on standby.
+Dialogue: 0,0:20:09.60,0:20:12.56,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:12.64,0:20:15.80,Default,,0,0,0,,{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:15.88,0:20:19.16,Default,,0,0,0,,{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:19.24,0:20:22.84,Default,,0,0,0,,{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:22.92,0:20:25.92,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:26.00,0:20:29.40,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:29.48,0:20:32.40,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:32.48,0:20:36.12,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:36.20,0:20:39.60,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:39.68,0:20:44.28,Default,,0,0,0,,{\i1}Come on, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:20:44.36,0:20:49.12,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:20:49.96,0:20:52.80,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:20:56.52,0:20:59.32,Default,,0,0,0,,{\i1}Trouble awaits{\i0}
+Dialogue: 0,0:20:59.40,0:21:02.88,Default,,0,0,0,,{\i1}With every step you enter a new lane{\i0}
+Dialogue: 0,0:21:02.96,0:21:06.04,Default,,0,0,0,,{\i1}To catch you by surprise{\i0}
+Dialogue: 0,0:21:06.12,0:21:09.52,Default,,0,0,0,,{\i1}So, we're ready to put up a fight{\i0}
+Dialogue: 0,0:21:10.20,0:21:12.92,Default,,0,0,0,,{\i1}Trust in me{\i0}
+Dialogue: 0,0:21:13.00,0:21:16.44,Default,,0,0,0,,{\i1}I am always here for you{\i0}
+Dialogue: 0,0:21:16.52,0:21:19.52,Default,,0,0,0,,{\i1}Every step of the way{\i0}
+Dialogue: 0,0:21:19.60,0:21:23.24,Default,,0,0,0,,{\i1}Right beside you to the finish line{\i0}
+Dialogue: 0,0:21:23.32,0:21:26.68,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:21:26.76,0:21:31.36,Default,,0,0,0,,{\i1}Come on, everybody let's go out anyway{\i0}
+Dialogue: 0,0:21:31.44,0:21:36.04,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:36.84,0:21:39.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:39.84,0:21:43.28,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:43.36,0:21:46.24,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:46.96,0:21:50.04,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:50.12,0:21:53.36,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:53.44,0:21:56.44,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:56.52,0:22:00.16,Default,,0,0,0,,{\i1}I'll see you through every time…{\i0}
